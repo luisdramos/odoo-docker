@@ -2,7 +2,7 @@ services:
   odoo:
     image: odoo:17.0
     container_name: odoo17
-    user: "101:101"  # Fuerza el usuario odoo (UID 101) dentro del contenedor
+    user: "101:101"  # Fuerza el usuario odoo (UID 101) dentro del contenedo
     ports:
       - "8070:8069"
       - "8072:8072"
