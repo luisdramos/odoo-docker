@@ -1,0 +1,5 @@
+<odoo>
+    <record id="group_telegram_bot_user" model="res.groups">
+        <field name="name">Telegram Bot User</field>
+    </record>
+</odoo>
