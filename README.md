@@ -1,30 +1,40 @@
-https://hub.docker.com/_/odoo
-https://www.youtube.com/watch?v=jzpp-sLP-gI
+> Odoo:18.0
 
-# Ejecucion en Poweshell o CMD 
-mkdir odoo-docker 
-cd odoo-docker
+# Descripcion del Proyecto
+Demo Odoo 18
 
-mkdir addons, postgresql\data
+# Requisitos 
 
-docker-compose up -d 
+Dcoker 4.43.2
 
-v799-i5bw-qphh
-
-
-
-docker-compose down
-docker-compose up -d
-
+# Estructura de modelos 
+```
 module
 ├── models
 │   ├── *.py
 │   └── __init__.py
 ├── data
 │   └── *.xml
+├── views
+│   └── *.xml
 ├── __init__.py
 └── __manifest__.py
+```
 
+> [!IMPORTANT]
+> Activar Docker 
+```
+  docker-compose up -d
+```
 
-./scripts/fix-permissions.sh
-docker-compose up -d
+> [!IMPORTANT]
+> Desactivar DOcker 
+```  
+  docker-compose down -v
+```
+
+> [!WARNING]
+> Asignacion de permisos correctamente scripts/fix-permissions.sh
+
+https://hub.docker.com/_/odoo
+https://www.youtube.com/watch?v=jzpp-sLP-gI
