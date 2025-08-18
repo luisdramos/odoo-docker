@@ -1,0 +1,2 @@
+id,name,model_id:ref,group_id:ref,perm_read,perm_write,perm_create,perm_unlink
+access_telegram_bot,access_telegram_bot,model_telegram_bot,,1,1,1,1
